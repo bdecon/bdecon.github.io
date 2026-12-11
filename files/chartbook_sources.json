@@ -135,9 +135,9 @@
     },
     {
       "name": "Money Stock (M2)",
-      "period": "Sep 2026",
+      "period": "Oct 2026",
       "freq": "monthly",
-      "last_changed": "2026-11-12"
+      "last_changed": "2026-12-11"
     },
     {
       "name": "Exchange Rate (REER)",
@@ -171,15 +171,15 @@
     },
     {
       "name": "Fed Balance Sheet",
-      "period": "Nov 11, 2026",
+      "period": "Dec 9, 2026",
       "freq": "weekly",
-      "last_changed": "2026-11-12"
+      "last_changed": "2026-12-11"
     },
     {
-      "name": "GDP (Advance)",
+      "name": "GDP (Second)",
       "period": "Q3 2026",
       "freq": "quarterly",
-      "last_changed": "2026-11-07"
+      "last_changed": "2026-12-11"
     },
     {
       "name": "GDP by Industry",
@@ -195,9 +195,9 @@
     },
     {
       "name": "Corporate Profits",
-      "period": "Q2 2026",
+      "period": "Q3 2026",
       "freq": "quarterly",
-      "last_changed": "2026-08-26"
+      "last_changed": "2026-12-11"
     },
     {
       "name": "Employment Costs",
@@ -207,15 +207,15 @@
     },
     {
       "name": "Financial Accounts",
-      "period": "Q2 2026",
+      "period": "Q3 2026",
       "freq": "quarterly",
-      "last_changed": "2026-09-12"
+      "last_changed": "2026-12-11"
     },
     {
       "name": "Current Account",
-      "period": "Q2 2026",
+      "period": "Q3 2026",
       "freq": "quarterly",
-      "last_changed": "2026-08-26"
+      "last_changed": "2026-12-11"
     },
     {
       "name": "International Investment",
@@ -322,6 +322,12 @@
       "last_changed": "2026-12-11"
     },
     {
+      "name": "Money Stock (M2)",
+      "period": "Oct 2026",
+      "freq": "monthly",
+      "last_changed": "2026-12-11"
+    },
+    {
       "name": "Mortgage Rates",
       "period": "Dec 10, 2026",
       "freq": "weekly",
@@ -334,16 +340,10 @@
       "last_changed": "2026-12-11"
     },
     {
-      "name": "Employment Situation",
-      "period": "Oct 2026",
-      "freq": "monthly",
-      "last_changed": "2026-12-04"
-    },
-    {
-      "name": "Personal Income & Outlays",
-      "period": "Oct 2026",
-      "freq": "monthly",
-      "last_changed": "2026-12-04"
+      "name": "Fed Balance Sheet",
+      "period": "Dec 9, 2026",
+      "freq": "weekly",
+      "last_changed": "2026-12-11"
     }
   ],
   "st_series": [
