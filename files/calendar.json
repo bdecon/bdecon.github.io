@@ -1,101 +1,10 @@
 {
-  "generated": "2026-12-14T09:49:09",
+  "generated": "2026-12-21T00:53:54",
   "range": {
-    "start": "2026-12-14",
-    "end": "2027-03-14"
+    "start": "2026-12-21",
+    "end": "2027-03-21"
   },
   "entries": [
-    {
-      "name": "Producer Price Index",
-      "date": "2026-12-15",
-      "time": "8:30 AM ET",
-      "frequency": "monthly",
-      "agency": "BLS"
-    },
-    {
-      "name": "TIC Capital Flows",
-      "date": "2026-12-15",
-      "time": "4:00 PM ET",
-      "frequency": "monthly",
-      "agency": "Treasury"
-    },
-    {
-      "name": "Industrial Production",
-      "date": "2026-12-16",
-      "time": "9:15 AM ET",
-      "frequency": "monthly",
-      "agency": "Fed"
-    },
-    {
-      "name": "Jobless Claims",
-      "date": "2026-12-17",
-      "time": "8:30 AM ET",
-      "frequency": "weekly",
-      "agency": "DOL"
-    },
-    {
-      "name": "Import/Export Prices",
-      "date": "2026-12-17",
-      "time": "8:30 AM ET",
-      "frequency": "monthly",
-      "agency": "BLS"
-    },
-    {
-      "name": "Mortgage Rates",
-      "date": "2026-12-17",
-      "time": "12:00 PM ET",
-      "frequency": "weekly",
-      "agency": "Freddie Mac"
-    },
-    {
-      "name": "Fed Balance Sheet",
-      "date": "2026-12-17",
-      "time": "4:30 PM ET",
-      "frequency": "weekly",
-      "agency": "Fed"
-    },
-    {
-      "name": "Exchange Rates (REER)",
-      "date": "2026-12-17",
-      "time": null,
-      "frequency": "monthly",
-      "agency": "BIS"
-    },
-    {
-      "name": "Current Account",
-      "date": "2026-12-18",
-      "time": "8:30 AM ET",
-      "frequency": "quarterly",
-      "agency": "BEA"
-    },
-    {
-      "name": "International Investment",
-      "date": "2026-12-18",
-      "time": "8:30 AM ET",
-      "frequency": "quarterly",
-      "agency": "BEA"
-    },
-    {
-      "name": "Consumer Sentiment",
-      "date": "2026-12-18",
-      "time": "10:00 AM ET",
-      "frequency": "monthly",
-      "agency": "U of Michigan"
-    },
-    {
-      "name": "State Unemployment",
-      "date": "2026-12-18",
-      "time": "10:00 AM ET",
-      "frequency": "monthly",
-      "agency": "BLS"
-    },
-    {
-      "name": "Consumer Credit (G.19)",
-      "date": "2026-12-18",
-      "time": "3:00 PM ET",
-      "frequency": "monthly",
-      "agency": "Fed"
-    },
     {
       "name": "Money Stock (M2)",
       "date": "2026-12-22",
@@ -147,14 +56,14 @@
     },
     {
       "name": "Consumer Credit (G.19)",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "time": "3:00 PM ET",
       "frequency": "monthly",
       "agency": "Fed"
     },
     {
       "name": "Fed Balance Sheet",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "time": "4:30 PM ET",
       "frequency": "weekly",
       "agency": "Fed"
@@ -347,6 +256,27 @@
       "time": "8:30 AM ET",
       "frequency": "monthly",
       "agency": "BEA/Census"
+    },
+    {
+      "name": "Retail Sales",
+      "date": "2027-03-16",
+      "time": "8:30 AM ET",
+      "frequency": "monthly",
+      "agency": "Census"
+    },
+    {
+      "name": "Housing Starts",
+      "date": "2027-03-17",
+      "time": "8:30 AM ET",
+      "frequency": "monthly",
+      "agency": "Census"
+    },
+    {
+      "name": "Exchange Rates (REER)",
+      "date": "2027-03-18",
+      "time": null,
+      "frequency": "monthly",
+      "agency": "BIS"
     }
   ]
 }
