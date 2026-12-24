@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-24",
   "releases": [
     {
       "name": "Employment Situation",
@@ -15,21 +15,21 @@
     },
     {
       "name": "Personal Income & Outlays",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-04"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Producer Price Index",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-11-19"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Import/Export Prices",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-11-19"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "JOLTS",
@@ -51,9 +51,9 @@
     },
     {
       "name": "Industrial Production",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-11-19"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Construction Spending",
@@ -69,9 +69,9 @@
     },
     {
       "name": "New Home Sales",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-04"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "House Prices",
@@ -81,9 +81,9 @@
     },
     {
       "name": "Consumer Sentiment",
-      "period": "Nov 2026",
+      "period": "Dec 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-04"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Capital Goods Orders",
@@ -111,9 +111,9 @@
     },
     {
       "name": "State Unemployment",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-04"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Metro Unemployment",
@@ -123,9 +123,9 @@
     },
     {
       "name": "TIC Capital Flows",
-      "period": "Sep 2026",
+      "period": "Oct 2026",
       "freq": "monthly",
-      "last_changed": "2026-11-19"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Treasury Statement",
@@ -135,21 +135,21 @@
     },
     {
       "name": "Money Stock (M2)",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-11"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Exchange Rate (REER)",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-11-19"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Electricity",
-      "period": "Sep 2026",
+      "period": "Oct 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-04"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Oil Production",
@@ -159,39 +159,39 @@
     },
     {
       "name": "Mortgage Rates",
-      "period": "Dec 10, 2026",
+      "period": "Dec 24, 2026",
       "freq": "weekly",
-      "last_changed": "2026-12-11"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Initial Jobless Claims",
-      "period": "Dec 5, 2026",
+      "period": "Dec 19, 2026",
       "freq": "weekly",
-      "last_changed": "2026-12-11"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Fed Balance Sheet",
-      "period": "Dec 9, 2026",
+      "period": "Dec 16, 2026",
       "freq": "weekly",
-      "last_changed": "2026-12-11"
+      "last_changed": "2026-12-24"
     },
     {
-      "name": "GDP (Second)",
+      "name": "GDP (Third)",
       "period": "Q3 2026",
       "freq": "quarterly",
-      "last_changed": "2026-12-11"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "GDP by Industry",
-      "period": "Q2 2026",
+      "period": "Q3 2026",
       "freq": "quarterly",
-      "last_changed": "2026-10-15"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "GDP by State",
-      "period": "Q2 2026",
+      "period": "Q3 2026",
       "freq": "quarterly",
-      "last_changed": "2026-10-15"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Corporate Profits",
@@ -225,9 +225,9 @@
     },
     {
       "name": "Public Debt",
-      "period": "Q1 2026",
+      "period": "Q2 2026",
       "freq": "quarterly",
-      "last_changed": "2026-10-15"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Labor Productivity",
@@ -286,64 +286,64 @@
   ],
   "recent": [
     {
-      "name": "Consumer Price Index",
+      "name": "Personal Income & Outlays",
       "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-11"
+      "last_changed": "2026-12-24"
     },
     {
-      "name": "International Trade",
+      "name": "Producer Price Index",
+      "period": "Nov 2026",
+      "freq": "monthly",
+      "last_changed": "2026-12-24"
+    },
+    {
+      "name": "Import/Export Prices",
+      "period": "Nov 2026",
+      "freq": "monthly",
+      "last_changed": "2026-12-24"
+    },
+    {
+      "name": "Industrial Production",
+      "period": "Nov 2026",
+      "freq": "monthly",
+      "last_changed": "2026-12-24"
+    },
+    {
+      "name": "New Home Sales",
+      "period": "Nov 2026",
+      "freq": "monthly",
+      "last_changed": "2026-12-24"
+    },
+    {
+      "name": "Consumer Sentiment",
+      "period": "Dec 2026",
+      "freq": "monthly",
+      "last_changed": "2026-12-24"
+    },
+    {
+      "name": "State Unemployment",
+      "period": "Nov 2026",
+      "freq": "monthly",
+      "last_changed": "2026-12-24"
+    },
+    {
+      "name": "TIC Capital Flows",
       "period": "Oct 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-11"
-    },
-    {
-      "name": "Wage Tracker",
-      "period": "Nov 2026",
-      "freq": "monthly",
-      "last_changed": "2026-12-11"
-    },
-    {
-      "name": "Consumer Expectations",
-      "period": "Nov 2026",
-      "freq": "monthly",
-      "last_changed": "2026-12-11"
-    },
-    {
-      "name": "CPS Microdata",
-      "period": "Nov 2026",
-      "freq": "monthly",
-      "last_changed": "2026-12-11"
-    },
-    {
-      "name": "Treasury Statement",
-      "period": "Nov 2026",
-      "freq": "monthly",
-      "last_changed": "2026-12-11"
+      "last_changed": "2026-12-24"
     },
     {
       "name": "Money Stock (M2)",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "freq": "monthly",
-      "last_changed": "2026-12-11"
+      "last_changed": "2026-12-24"
     },
     {
-      "name": "Mortgage Rates",
-      "period": "Dec 10, 2026",
-      "freq": "weekly",
-      "last_changed": "2026-12-11"
-    },
-    {
-      "name": "Initial Jobless Claims",
-      "period": "Dec 5, 2026",
-      "freq": "weekly",
-      "last_changed": "2026-12-11"
-    },
-    {
-      "name": "Fed Balance Sheet",
-      "period": "Dec 9, 2026",
-      "freq": "weekly",
-      "last_changed": "2026-12-11"
+      "name": "Exchange Rate (REER)",
+      "period": "Nov 2026",
+      "freq": "monthly",
+      "last_changed": "2026-12-24"
     }
   ],
   "st_series": [
