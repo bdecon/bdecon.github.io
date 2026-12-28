@@ -1,66 +1,10 @@
 {
-  "generated": "2026-12-21T00:53:54",
+  "generated": "2026-12-28T01:55:59",
   "range": {
-    "start": "2026-12-21",
-    "end": "2027-03-21"
+    "start": "2026-12-28",
+    "end": "2027-03-28"
   },
   "entries": [
-    {
-      "name": "Money Stock (M2)",
-      "date": "2026-12-22",
-      "time": "1:00 PM ET",
-      "frequency": "monthly",
-      "agency": "Fed"
-    },
-    {
-      "name": "GDP",
-      "date": "2026-12-23",
-      "time": "8:30 AM ET",
-      "frequency": "quarterly",
-      "agency": "BEA"
-    },
-    {
-      "name": "Personal Income & Outlays",
-      "date": "2026-12-23",
-      "time": "8:30 AM ET",
-      "frequency": "monthly",
-      "agency": "BEA"
-    },
-    {
-      "name": "GDP by State",
-      "date": "2026-12-23",
-      "time": "8:30 AM ET",
-      "frequency": "quarterly",
-      "agency": "BEA"
-    },
-    {
-      "name": "GDP by Industry",
-      "date": "2026-12-23",
-      "time": "8:30 AM ET",
-      "frequency": "quarterly",
-      "agency": "BEA"
-    },
-    {
-      "name": "Jobless Claims",
-      "date": "2026-12-24",
-      "time": "8:30 AM ET",
-      "frequency": "weekly",
-      "agency": "DOL"
-    },
-    {
-      "name": "Mortgage Rates",
-      "date": "2026-12-24",
-      "time": "12:00 PM ET",
-      "frequency": "weekly",
-      "agency": "Freddie Mac"
-    },
-    {
-      "name": "Consumer Credit (G.19)",
-      "date": "2026-12-28",
-      "time": "3:00 PM ET",
-      "frequency": "monthly",
-      "agency": "Fed"
-    },
     {
       "name": "Fed Balance Sheet",
       "date": "2026-12-28",
@@ -97,13 +41,6 @@
       "agency": "Freddie Mac"
     },
     {
-      "name": "Consumer Credit (G.19)",
-      "date": "2026-12-31",
-      "time": "3:00 PM ET",
-      "frequency": "monthly",
-      "agency": "Fed"
-    },
-    {
       "name": "Fed Balance Sheet",
       "date": "2026-12-31",
       "time": "4:30 PM ET",
@@ -125,11 +62,25 @@
       "agency": "BEA/Census"
     },
     {
+      "name": "Consumer Credit (G.19)",
+      "date": "2027-01-08",
+      "time": "3:00 PM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
+    },
+    {
       "name": "Retail Sales",
       "date": "2027-01-15",
       "time": "8:30 AM ET",
       "frequency": "monthly",
       "agency": "Census"
+    },
+    {
+      "name": "Industrial Production",
+      "date": "2027-01-15",
+      "time": "9:15 AM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
     },
     {
       "name": "Housing Starts",
@@ -144,6 +95,13 @@
       "time": null,
       "frequency": "monthly",
       "agency": "BIS"
+    },
+    {
+      "name": "Money Stock (M2)",
+      "date": "2027-01-26",
+      "time": "1:00 PM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
     },
     {
       "name": "Durable Goods Orders",
@@ -195,11 +153,25 @@
       "agency": "BEA/Census"
     },
     {
+      "name": "Consumer Credit (G.19)",
+      "date": "2027-02-05",
+      "time": "3:00 PM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
+    },
+    {
       "name": "Retail Sales",
       "date": "2027-02-17",
       "time": "8:30 AM ET",
       "frequency": "monthly",
       "agency": "Census"
+    },
+    {
+      "name": "Industrial Production",
+      "date": "2027-02-17",
+      "time": "9:15 AM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
     },
     {
       "name": "Housing Starts",
@@ -214,6 +186,13 @@
       "time": null,
       "frequency": "monthly",
       "agency": "BIS"
+    },
+    {
+      "name": "Money Stock (M2)",
+      "date": "2027-02-23",
+      "time": "1:00 PM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
     },
     {
       "name": "New Home Sales",
@@ -251,11 +230,32 @@
       "agency": "Census"
     },
     {
+      "name": "Consumer Credit (G.19)",
+      "date": "2027-03-05",
+      "time": "3:00 PM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
+    },
+    {
       "name": "International Trade",
       "date": "2027-03-09",
       "time": "8:30 AM ET",
       "frequency": "monthly",
       "agency": "BEA/Census"
+    },
+    {
+      "name": "Financial Accounts (Z.1)",
+      "date": "2027-03-11",
+      "time": "12:00 PM ET",
+      "frequency": "quarterly",
+      "agency": "Fed"
+    },
+    {
+      "name": "Industrial Production",
+      "date": "2027-03-15",
+      "time": "9:15 AM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
     },
     {
       "name": "Retail Sales",
@@ -277,6 +277,34 @@
       "time": null,
       "frequency": "monthly",
       "agency": "BIS"
+    },
+    {
+      "name": "New Home Sales",
+      "date": "2027-03-23",
+      "time": "10:00 AM ET",
+      "frequency": "monthly",
+      "agency": "Census"
+    },
+    {
+      "name": "Money Stock (M2)",
+      "date": "2027-03-23",
+      "time": "1:00 PM ET",
+      "frequency": "monthly",
+      "agency": "Fed"
+    },
+    {
+      "name": "Current Account",
+      "date": "2027-03-24",
+      "time": "8:30 AM ET",
+      "frequency": "quarterly",
+      "agency": "BEA"
+    },
+    {
+      "name": "Durable Goods Orders",
+      "date": "2027-03-25",
+      "time": "8:30 AM ET",
+      "frequency": "monthly",
+      "agency": "Census"
     }
   ]
 }
